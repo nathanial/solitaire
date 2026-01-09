@@ -16,4 +16,3 @@ Thumbs.db
 
 # Local overrides
 lakefile.local.lean
-lake-manifest-backup.json
