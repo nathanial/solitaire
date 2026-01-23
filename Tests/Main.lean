@@ -95,8 +95,6 @@ test "Initial state is not won" := do
   let state := GameState.new 42
   ensure (!state.checkWin) "Initial state should not be won"
 
-#generate_tests
-
 end Solitaire.Tests
 
 def main : IO UInt32 := do
